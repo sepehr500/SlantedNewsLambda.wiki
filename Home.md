@@ -2,7 +2,7 @@
 ### Right:
 - [x] Fox
 - [x] Brietbart
-- [ ] Wall Street Journal
+- [x] Wall Street Journal
 - [x] Drudge
 - [x] Daily Caller
 - [ ] National Review
@@ -21,9 +21,9 @@
 
 ### Left:
 - [ ] CNN
-- [ ] Washington Post
-- [ ] Vox
-- [ ] Politico
+- [x] Washington Post
+- [x] Vox
+- [x] Politico
 - [ ] MSNBC
 - [ ] Huffington Post
 - [ ] Mother Jones
