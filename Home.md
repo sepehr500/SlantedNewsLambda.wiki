@@ -10,13 +10,13 @@
 - [x] The Blaze
 
 ### Center:
-- [ ] NPR
-- [ ] AP
+- [x] NPR
+- [x] AP
 - [ ] Reuters
-- [ ] Economist
-- [ ] The Hill
+- [x] Economist
+- [x] The Hill
 - [ ] NBC
-- [ ] CBS
+- [x] CBS
 - [ ] Axios (?)
 
 ### Left:
