@@ -25,5 +25,5 @@
 - [x] Vox
 - [x] Politico
 - [ ] MSNBC
-- [ ] Huffington Post
+- [x] Huffington Post
 - [ ] Mother Jones
